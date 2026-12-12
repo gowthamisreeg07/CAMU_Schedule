@@ -136,7 +136,7 @@ Publish the website in the LocalHost.
     <div class="container-fluid">
 
         <h2 class="text-center">
-            WEEKLY TIME TABLE - NANDHINI S (26016907)
+            WEEKLY TIME TABLE - Gowthami Sree.G (26004355)
         </h2>
 
         <br>
@@ -158,22 +158,22 @@ Publish the website in the LocalHost.
 
                 <tr>
                     <th class="time">8.00am TO 9.30am</th>
-                    <td>FWAD</td>
-                    <td>FWAD</td>
-                    <td>DE</td>
-                    <td>CDS</td>
+                    <td>CALCULUS</td>
+                    <td>FCC</td>
+                    <td>CALCULUS</td>
                     <td>PP</td>
-                    <td>DE</td>
+                    <td>FCC</td>
+                    <td>PP</td>
                 </tr>
 
                 <tr>
                     <th class="time">9.45am TO 11.15am</th>
                     <td>PP</td>
+                    <td>EDM</td>
                     <td class="free">FREE SLOT</td>
+                    <td>JAP</td>
                     <td class="free">FREE SLOT</td>
-                    <td class="free">FREE SLOT</td>
-                    <td class="free">FREE SLOT</td>
-                    <td>CAL</td>
+                    <td>BEEE</td>
                 </tr>
 
                 <tr>
@@ -186,21 +186,21 @@ Publish the website in the LocalHost.
                 <tr>
                     <th class="time">1.15pm TO 2.45pm</th>
                     <td class="free">FREE SLOT</td>
-                    <td>CAL</td>
                     <td class="free">FREE SLOT</td>
                     <td class="free">FREE SLOT</td>
+                    <td>FWAD</td>
                     <td class="free">FREE SLOT</td>
                     <td>FWAD</td>
                 </tr>
 
                 <tr>
                     <th class="time">3.00pm TO 4.30pm</th>
-                    <td>CA</td>
-                    <td>PP</td>
-                    <td>CA</td>
-                    <td>BEEE</td>
+                    <td>FWAD</td>
                     <td class="free">FREE SLOT</td>
-                                        <td class="free">FREE SLOT</td>
+                    <td class="free">FREE SLOT</td>
+                    <td>FWAD</td>
+                    <td class="free">FREE SLOT</td>
+                                        <td>FWAD</td>
 
                 </tr>
 
@@ -225,26 +225,26 @@ Publish the website in the LocalHost.
 
                 <tr>
                     <td>1</td>
-                    <td>19AI414</td>
+                    <td>19AI119</td>
                     <td>Fundamentals of Web Application Development (FWAD)</td>
                 </tr>
 
                 <tr>
                     <td>2</td>
-                    <td>19EE302</td>
-                    <td>DEGITAL ELECTRONIS(DE)</td>
+                    <td>J190</td>
+                    <td>Japanese Language(JAP)</td>
                 </tr>
 
                 <tr>
                     <td>3</td>
-                    <td>19MA211</td>
-                    <td>CALCULUS AND MATRICES (CAL)</td>
+                    <td>19MA201</td>
+                    <td>CALCULUS AND MATRICES (CALCULUS)</td>
                 </tr>
 
                 <tr>
                     <td>4</td>
-                    <td>19CS305</td>
-                    <td>Computer Architecture (CA)</td>
+                    <td>19AI302</td>
+                    <td>Engineering Design and modelling(EDM)</td>
                 </tr>
 
                 <tr>
@@ -255,13 +255,13 @@ Publish the website in the LocalHost.
 
                 <tr>
                     <td>6</td>
-                    <td>19EY708</td>
-                    <td>Career Development Skills (CDS)</td>
+                    <td>19CS547</td>
+                    <td>Fundamentals of Cryptocurrency(FCC) </td>
                 </tr>
 
                 <tr>
                     <td>7</td>
-                    <td>19EE408</td>
+                    <td>19EE305</td>
                     <td>BASIC ELECTRONIS AND ELECTRICAL ENGINEERING(BEEE)</td>
                 </tr>
 
@@ -275,15 +275,17 @@ Publish the website in the LocalHost.
     
     <!-- Footer -->
     <footer class="text-center">
-        <p>Designed by Nandhini S</p>
-        <p>B.Tech Information Technology | 26016907</p>
+        <p>Designed by Gowthami Sree.G</p>
+        <p>B.E Computer Science Engineering | 26004355</p>
     </footer>
 
 </body>
 </html>
 
 ## OUTPUT:
-<img width="1917" height="962" alt="image" src="https://github.com/user-attachments/assets/a8655594-0abe-42db-a632-97f007429959" />
+<img width="1890" height="633" alt="Screenshot 2026-12-12 221104" src="https://github.com/user-attachments/assets/743eb581-93d4-4a81-b98e-8a0050b610ee" />
+<img width="1883" height="707" alt="Screenshot 2026-12-12 221119" src="https://github.com/user-attachments/assets/cccb9695-083d-4db7-9d5e-021f39e24e40" />
+
 
 ## RESULT:
 A responsive and visually appealing CAMU Schedule web page using Bootstrap is designed successfully.
